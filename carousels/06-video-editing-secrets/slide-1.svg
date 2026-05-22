@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Midas Advantage carousel slide">
+  <rect width="1080" height="1350" fill="#0E0E0E"/>
+<rect x="0" y="0" width="1080" height="1350" fill="url(#vig)"/><defs><radialGradient id="vig" cx="50%" cy="50%" r="75%"><stop offset="60%" stop-color="#0E0E0E" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.6"/></radialGradient></defs><g transform="translate(338,190)"><rect width="404" height="56" rx="28" fill="#2A2A2A"/><text x="202" y="38" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="600" font-size="24" fill="#FFFFFF">Edit like a 6-figure studio</text></g>
+  <g transform="translate(60,90)">
+    <text x="0" y="0" font-family="'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif"
+          font-weight="900" font-size="58" fill="#D4AF37"
+          letter-spacing="-2">M</text>
+    <text x="62" y="-8" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"
+          font-weight="700" font-size="22" fill="#FFFFFF">Midas Advantage</text>
+    <text x="62" y="18" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"
+          font-weight="400" font-size="20" fill="#FFFFFF" opacity="0.85">Follow my account</text>
+  </g>
+<text x="540" y="595" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Impact,sans-serif" font-weight="900" font-size="92" fill="#FFFFFF" letter-spacing="-2">VIDEO EDITS</text><text x="540" y="705" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Impact,sans-serif" font-weight="900" font-size="92" fill="#FFFFFF" letter-spacing="-2">THAT LOOK</text><text x="540" y="815" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Impact,sans-serif" font-weight="900" font-size="92" fill="#B91538" letter-spacing="-2">10X MORE</text><text x="540" y="925" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Impact,sans-serif" font-weight="900" font-size="92" fill="#FFFFFF" letter-spacing="-2">EXPENSIVE</text><g transform="translate(470,1060)" fill="#B91538"><polygon points="0,0 140,80 0,160"/></g>
+  <g transform="translate(60,1260)">
+    <text x="0" y="0" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"
+          font-weight="700" font-size="26" fill="#FFFFFF">@midasadvantage</text>
+    
+    <g transform="translate(305,-18)" stroke="#D4AF37" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0 12 L34 0 L24 30 L18 18 Z"/>
+      <path d="M-14 6 L12 -2 L8 14 Z"/>
+    </g>
+  </g>
+  <g transform="translate(1000,1260)" text-anchor="end">
+    <text x="0" y="0" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"
+          font-weight="700" font-size="26" fill="#FFFFFF">Save this post</text>
+    
+    <g transform="translate(-50,-32)" fill="#D4AF37">
+      <path d="M0 0 H32 V40 L16 30 L0 40 Z"/>
+    </g>
+  </g>
+</svg>

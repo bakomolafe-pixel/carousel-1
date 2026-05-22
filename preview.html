@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Midas Advantage - Carousel Preview</title>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      margin: 0;
+      font-family: -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      background: #f3f3f3;
+      color: #1a1a1a;
+    }
+    header {
+      padding: 32px 40px 16px;
+      background: #0e0e0e;
+      color: #fff;
+    }
+    header h1 { margin: 0; font-size: 28px; }
+    header p  { margin: 6px 0 0; opacity: .8; }
+    main { padding: 24px 40px 80px; }
+    section { margin: 40px 0; }
+    section h2 {
+      font-size: 22px;
+      margin: 0 0 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #b91538;
+      color: #7e0e27;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+    }
+    .slide {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,.08);
+      aspect-ratio: 1080 / 1350;
+    }
+    .slide img { width: 100%; height: 100%; display: block; }
+    .label {
+      font-size: 12px;
+      color: #555;
+      margin-top: 6px;
+      text-align: center;
+    }
+    @media (max-width: 900px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Midas Advantage - Instagram Carousels</h1>
+    <p>12 storytelling carousels - 5 slides each - 60 SVGs total</p>
+  </header>
+  <main id="root"></main>
+
+  <script>
+    const carousels = [
+      ["01-website-costing-customers",  "5 Signs Your Website Is Costing You Customers"],
+      ["02-zero-to-six-figures",        "From Zero to 6-Figures in 90 Days (Case Study)"],
+      ["03-graphic-design-mistakes",    "7 Graphic Design Mistakes Killing Your Credibility"],
+      ["04-website-in-7-days",          "Behind the Scenes: A Website in 7 Days"],
+      ["05-viral-post-anatomy",         "Anatomy of a Viral Social Media Post"],
+      ["06-video-editing-secrets",      "Video Editing Secrets That Look 10x More Expensive"],
+      ["07-partner-not-freelancer",     "Why You Need a Digital Partner, Not a Freelancer"],
+      ["08-cost-of-cheap-design",       "The Real Cost of Cheap Design"],
+      ["09-content-pillars-101",        "Content Pillars 101 (What to Post)"],
+      ["10-brand-glow-ups",             "Before and After: 3 Brand Glow-Ups"],
+      ["11-five-second-rule",           "The 5-Second Rule on Your Website"],
+      ["12-reels-vs-static-2026",       "Reels vs Static Posts in 2026"],
+    ];
+
+    const root = document.getElementById("root");
+    carousels.forEach(([slug, title], i) => {
+      const sec = document.createElement("section");
+      sec.innerHTML = `<h2>${String(i + 1).padStart(2, "0")}. ${title}</h2>`;
+      const grid = document.createElement("div");
+      grid.className = "grid";
+      for (let n = 1; n <= 5; n++) {
+        const wrap = document.createElement("div");
+        wrap.innerHTML = `
+          <div class="slide">
+            <img src="carousels/${slug}/slide-${n}.svg"
+                 alt="${title} - slide ${n}" loading="lazy"/>
+          </div>
+          <div class="label">slide-${n}.svg</div>`;
+        grid.appendChild(wrap);
+      }
+      sec.appendChild(grid);
+      root.appendChild(sec);
+    });
+  </script>
+</body>
+</html>
